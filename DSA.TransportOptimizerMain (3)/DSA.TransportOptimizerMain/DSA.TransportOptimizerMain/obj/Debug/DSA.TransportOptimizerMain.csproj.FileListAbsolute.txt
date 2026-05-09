@@ -1,0 +1,16 @@
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.csproj.AssemblyReference.cache
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.csproj.CoreCompileInputs.cache
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\bin\Debug\DSA.TransportOptimizerMain.exe.config
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\bin\Debug\DSA.TransportOptimizerMain.exe
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\bin\Debug\DSA.TransportOptimizerMain.pdb
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.exe
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.pdb
+C:\Users\84349\source\repos\DSA\Project\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.exe.config
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\bin\Debug\DSA.TransportOptimizerMain.exe.config
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\bin\Debug\DSA.TransportOptimizerMain.exe
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\bin\Debug\DSA.TransportOptimizerMain.pdb
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.exe.config
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.exe
+C:\Users\ADMIN\Downloads\DSA.TransportOptimizerMain (3)\DSA.TransportOptimizerMain\DSA.TransportOptimizerMain\obj\Debug\DSA.TransportOptimizerMain.pdb
